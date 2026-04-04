@@ -98,5 +98,6 @@ Uses try-except blocks for API calls and file operations
 
 Validates transaction data thoroughly before analysis
 
-Ensures program continues execution with meaningful error messages and status updates
+Ensures program continues execution with meaningful error messages and status updates.
+
 
